@@ -1,0 +1,144 @@
+    /* ---------- NAVBAR ---------- */
+    nav.v483_10 {
+      position: relative;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 24px;
+  background: rgba(17,34,54,1);
+    }
+
+    .v483_11 {
+      display: inline-block;
+      width: 120px;
+      height: 70px;
+      background: url("../images/v483_11.png") no-repeat center center / contain;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin: 0 auto;
+      padding: 0;
+      align-items: center;
+      flex: 1;
+      justify-content: center;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: white;
+      transition: 0.3s;
+    }
+
+    .nav-links a.active {
+      background: rgba(192,160,85,1);
+      color: #262626;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    .v483_12.contacto-desktop {
+      background: rgba(192,160,85,1);
+      padding: 12px 18px;
+      border-radius: 8px;
+      color: #262626;
+      font-weight: 600;
+      text-decoration: none;
+      margin-left: auto;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        right: 12px;
+        left: 12px;
+  background: rgba(17,34,54,1);
+        padding: 16px;
+        border-radius: 8px;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .nav-links.show {
+        display: flex !important;
+      }
+
+      .v483_12.contacto-desktop {
+        display: none;
+      }
+    }
+
+    /* ---------- FORMULARIO ---------- */
+    section#contacto {
+      padding: 60px 20px;
+      background: #f7f7f7;
+    }
+
+    section#contacto h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #112236;
+    }
+
+    form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    form button {
+      background: rgba(192,160,85,1);
+      border: none;
+      padding: 14px;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #262626;
+    }
+
+    form button:hover {
+      background: #d1b060;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: #112236;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 15px;
+    }
+
+    footer .footer-links a {
+      color: #c0a055;
+      text-decoration: none;
+    }
+
+    footer p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.8;
+    }
